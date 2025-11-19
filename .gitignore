@@ -1,0 +1,24 @@
+# Telegram credentials and session files
+config.json
+session_name.session
+session_name.session_journal
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+pyenv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

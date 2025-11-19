@@ -1,0 +1,16 @@
+{
+  "telegram": {
+    "api_id": "YOUR_API_ID",
+    "api_hash": "YOUR_API_HASH",
+    "phone": "+1234567890"
+  },
+  "categories": {
+    "Work": ["work", "office", "company"],
+    "Personal": ["personal", "family", "friends"],
+    "Tech": ["tech", "programming", "dev", "code"],
+    "News": ["news", "updates", "announcements"]
+  },
+  "settings": {
+    "min_confidence": 0.1
+  }
+}
